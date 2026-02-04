@@ -1,20 +1,17 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Projeto Web – React + Vite + TypeScript
 
-# Run and deploy your AI Studio app
+## Descrição
 
-This contains everything you need to run your app locally.
+Este repositório contém os arquivos do meu site, desenvolvido utilizando **React**, **Vite** e **TypeScript**, com foco em organização do código, performance e boas práticas de desenvolvimento frontend.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1IfnxKpiZ_wv-uGUdHwyX6mwbKDLA33bw
+O projeto foi criado como prática de desenvolvimento web, utilizando uma abordagem criativa (vibecoding), aliada a uma estrutura técnica moderna.
 
-## Run Locally
+---
 
-**Prerequisites:**  Node.js
+## Objetivo do Projeto
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- Desenvolver um site utilizando tecnologias modernas do frontend
+- Praticar organização de componentes e estrutura de pastas
+- Utilizar TypeScript para maior segurança e qualidade do código
+- Aplicar conceitos de build e ambiente de desenvolvimento com Vite
+- Criar um projeto prático para estudos e portfólio
